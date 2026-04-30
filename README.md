@@ -1,3 +1,4 @@
+![CareFlow Dashboard](https://raw.githubusercontent.com/pavithraB-wec/CareFlow_MediCareConnect_Unified_Dashboard/main/dashboard.png)
 # 🏥 CareFlow MediCareConnect — Unified Dashboard v3.0
 
 A complete unified React app with **two portals** running as a single dashboard.
